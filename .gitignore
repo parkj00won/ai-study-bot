@@ -1,0 +1,27 @@
+# 비밀 — 절대 올리지 않는다
+.env
+.env.*
+!.env.example
+
+# RAG 자료와 인덱스 — 저장소에는 올리지 않고 README 에 출처만 적는다
+my_data/
+index_my/
+
+# 실행 중 생기는 파일
+todos.json
+__pycache__/
+venv/
+.venv/
+*.pyc
+
+test_results.md
+test_slack_results.md
+bot_run.log
+bot_run.err
+index_exp/
+test_run.log
+show_out.txt
+graph_out.txt
+graph_err.txt
+exp_out.txt
+exp_err.txt

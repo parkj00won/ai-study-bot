@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community   # FAISS
+langchain-ollama
+langchain-text-splitters
+langchain[mcp]        # MCP 어댑터 (fastmcp 가 함께 설치됩니다)
+langgraph             # StateGraph · ToolNode · InMemorySaver · interrupt · Command
+faiss-cpu
+python-dotenv
+pydantic
+slack_bolt            # Socket Mode 봇
+pypdf                 # build_my_index.py — PDF 를 읽을 때만
