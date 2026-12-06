@@ -116,4 +116,6 @@ python slack_agent_bot.py           # 슬랙 봇 실행
 
 - `01_build_index_show.png` — `build_my_index.py --show`
 - `02_bot_graph_terminal.png` — `bot_graph.py` (내 자료 질문 · 📚 근거 · MCP 도구 호출 1개)
-- `03_slack_thread.png` — 슬랙 대화 (내 자료 질문 3개 이상 · 📚 근거 · 이어 묻기 1개)
+- `03_slack_thread_1.png` — 슬랙: «RAG 에서 검색 결과 평가는 어떻게 해?» → 답 + 📚 근거 + 경로
+- `03_slack_thread_2.png` — 슬랙: «임베딩 모델 고를 때 뭐 봐야 돼?» (구어체) → 답 + 📚 근거
+- `03_slack_thread_3.png` — 슬랙: «청크 오버랩은 보통 몇 퍼센트로 잡아?» → 같은 스레드 «그럼 청크 크기는 얼마가 좋아?» 이어 묻기 (두 답 모두 틀림 — 위 6번 한계 1 · 2행)
